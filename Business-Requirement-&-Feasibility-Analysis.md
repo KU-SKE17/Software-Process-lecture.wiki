@@ -1,5 +1,3 @@
-# Business Requirement & Feasibility Analysis
-
 ## Table of Contents
 
 - [Requirement Development & Management](#requirement-development--management)
