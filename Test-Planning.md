@@ -1,5 +1,3 @@
-# Test Planning
-
 ## Information included in a Test Plan?
 
 - Scope
