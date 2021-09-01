@@ -1,6 +1,6 @@
 Software Process lecture
 
-* [week3 Requirement](https://github.com/SKE-survivors/Software-Process-lecture/wiki/week3)
+* [week3 Requirement](https://github.com/SKE-survivors/Software-Process-lecture/wiki/Business-Requirement-&-Feasibility-Analysis)
 
 Software V&V lecture
 
