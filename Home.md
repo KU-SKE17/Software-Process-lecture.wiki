@@ -5,5 +5,6 @@ Software Process lecture
 
 Software V&V lecture
 
+* [week2 V-Model and Testing](https://github.com/SKE-survivors/Software-Process-lecture/wiki/V-Model-and-Testing)
 * [week3 Test Planning](https://github.com/SKE-survivors/Software-Process-lecture/wiki/Test-Planning)
 * [week4 Project State](https://github.com/SKE-survivors/Software-Process-lecture/wiki/Project-State)
