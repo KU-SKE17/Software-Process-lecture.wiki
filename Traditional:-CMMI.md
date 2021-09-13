@@ -12,7 +12,7 @@
 1. Doing
 
    - [week3](https://github.com/SKE-survivors/Software-Process-lecture/wiki/Business-Requirement-&-Feasibility-Analysis) Requirement Development & Management
-   - [Software V&V course](xxx) Verification & Validation
+   - [Software V&V course](https://github.com/ZEZAY/Software-Process-lecture/wiki) Verification & Validation
    - Technical Solution
    - Product integration
 
