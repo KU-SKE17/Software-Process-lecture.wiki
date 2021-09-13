@@ -11,15 +11,15 @@
 
 1. Doing
 
-   - [week3](week3.md) Requirement Development & Management
+   - [week3](https://github.com/SKE-survivors/Software-Process-lecture/wiki/Business-Requirement-&-Feasibility-Analysis) Requirement Development & Management
    - [Software V&V course](xxx) Verification & Validation
    - Technical Solution
    - Product integration
 
 2. Managing
 
-   - [week5](week5.md) Estimating
-   - [week4](week4.md) Planning
+   - [week5](https://github.com/ZEZAY/Software-Process-lecture/wiki/Estimation-&-Schedule) Estimating
+   - [week4](https://github.com/SKE-survivors/Software-Process-lecture/wiki/Project-Planning) Planning
    - Monitoring & Control
 
 3. Enabling
