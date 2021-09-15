@@ -500,3 +500,37 @@
 6. In Mockito, it is possible to create an object that is both a stub and a mock.
 
    - True
+
+## Introduction to User Stories and Behavior-Driven Development
+
+1. Why are User Stories important in software testing?
+
+   - They provide a way of developing software requirements by viewing the system from a user's perspective.
+
+2. User Stories are mainly expressed using the rule
+
+   - As a < role >, I want < feature > so that < reason >
+
+3. Why are roles used in User Stories?
+
+   - To identify all the different kinds of users in the end product.
+
+4. Why are reasons useful in User Stories? (Check all that apply)
+
+   - To prioritize features.
+   - To improve testing by providing context.
+   - To detect overlapping functionality between features.
+   - Not: To justify the importance of testing a specific feature.
+   - Not: To convince the leading engineer regarding the implementation of a feature.
+
+5. Epics are different from detailed User Stories because...
+
+   - they involve a story that applies to a broad range of users.
+
+6. The Gherkin language is an effective way to...
+
+   - express a User Story in such a way that it can be used to generate tests.
+
+7. Behavior-driven development puts the user at the center of the testing cycle.
+
+   - True
