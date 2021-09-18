@@ -3,7 +3,7 @@ Software Process lecture
 * [week2 CMMI](https://github.com/ZEZAY/Software-Process-lecture/wiki/Traditional:-CMMI)
 * [week3 Requirement](https://github.com/SKE-survivors/Software-Process-lecture/wiki/Business-Requirement-&-Feasibility-Analysis)
 * [week4 Project Planning](https://github.com/SKE-survivors/Software-Process-lecture/wiki/Project-Planning)
-* [week5 Estimation & Schedule](https://github.com/ZEZAY/Software-Process-lecture/wiki/Estimation-&-Schedule)
+* [week5 Effort Estimation & Schedule](https://github.com/ZEZAY/Software-Process-lecture/wiki/Effort-Estimation-&-Schedule)
 
 Software V&V lecture
 
