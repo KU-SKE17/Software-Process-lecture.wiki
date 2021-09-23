@@ -20,30 +20,37 @@
 Company Income -> `Revenues`
 
 ```
-- Production Cost = Gross Profit (or Gross Margin)
+Revenues = Price per Unit * Unit Sold
 ```
 
-- Production Cost -> CoGS (Cost of Good Sold)
+- Revenues Unit -> Income/Revenue
 
 ```
-- Operating Expenses = Operating Income
+Revenues - CoGS = Gross Profit
 ```
 
-- Operating Expenses -> Selling, General and Admin (SG&A)
-- Operating Income -> represents the pretax income earned (or loss) from the core operations of the business
+- CoGS (`Cost of Good Sold`) -> Production Cost (raw material, shipment cost)
+- Gross Profit -> Gross Margin
 
 ```
-+/- Operating Profit = Income before income taxes
+Gross Profit - Operating Expenses = Operating Profit
+```
+
+- `Operating Expenses` -> Selling, General and Admin (SG&A) (business, rent, salaries)
+- Operating Profit/Income -> represents the pretax income earned (or loss) from the core operations of the business
+
+```
++ Operating Profit = Income before Interest & Taxes
 ```
 
 - Operating Profit -> Other income and expense
 
 ```
-- Income Taxes = Net Income
+Operating Profit - Non-Operating Expenses = Net Profit
 ```
 
-- Income Taxes -> EBITDA (Earning Before Interest, Taxes, Depreciation & Amortization)
-- Net Income -> Net Profit/Lost, Bottom Line
+- `Non-Operating Expenses` -> Income Taxes, EBITDA (Earning Before Interest, Taxes, Depreciation & Amortization)
+- Net Profit -> Net Income/Lost, Bottom Line
 
 ### Company vs Individual Spending
 
@@ -83,23 +90,47 @@ Company Income -> `Revenues`
 
 - Calculate Budget
 
-  1. Estimate Required Assets
+  1. Estimate Required Assets (`Cost`)
 
      - Estimate Depreciation Period (i.e. 5 Years)
      - Estimate annual Maintenance Fee (i.e. 10%++)
 
-  2. Estimate Earning Capability
+  2. Estimate Earning Capability (`Unit`)
 
      - The number of units that you can shift to the market per year.
 
-  3. Estimate Production Cost
+  3. Estimate Production `Cost`
 
-  4. Estimate Operation Cost
+  4. Estimate Operation `Cost`
 
      - Estimate Sale & Marketing Fee
-     - Estimate Human Resource Cost (Salary, Personal Expense)
+     - Estimate Human Resource Cost (Salary, Bonus, Personal Expense)
      - Estimate Salary Increase (10%)
 
-- Thinking About Procurement
+- Thinking About `Procurement`
 
-- Income Statement Plan
+- Income Statement Plan (Benefits & ROI)
+
+  find `Net Profit` per year
+
+  ```
+  Income
+  - Production Cost = Gross Profit
+  - Operation Cost = Operation Income
+  + Other Income = Income before Interest & Tax
+  - Interest
+  - Tax
+  = Net Income
+  ```
+
+  `Good Investment` should be sufficient to cover
+
+  1. Estimated Required Equipment
+  2. First Year Cost (Exclude Depreciation)
+
+  In conclusion, it should be available to provide
+  sufficient `Cash Flow`
+
+  `ROI` (Return Of Investment)
+
+  "ROI within \<NUMBER> years if Investment = \<AMOUNT_OF_MONEY>"
