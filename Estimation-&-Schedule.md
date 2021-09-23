@@ -18,23 +18,32 @@ in model assumptions
 
 ### Three-Point Technique
 
-- `Estimation` = (Optimistic + 4(Most likely) + Pessimistic) / 6
+```
+Estimation = (Optimistic + 4(Most likely) + Pessimistic) / 6
+```
 
-- Standard Deviation `SD` = (Pessimistic - Optimistic) / 6
+```
+SD = (Pessimistic - Optimistic) / 6
+```
 
-- note.
-  - Optimistic -> shortest expected
-  - Most likely -> usually experience
-  - Pessimistic -> longest expected (everything go wrong)
+note.
+
+- SD -> Standard Deviation
+- Optimistic -> shortest expected
+- Most likely -> usually experience
+- Pessimistic -> longest expected (everything go wrong)
 
 ### Fibonacci
 
-- Estimation usually use Fibonacci sequence (0, 1, 1, 3, 5, 8, ...)
+- Estimation `usually` use Fibonac ci sequence (0, 1, 1, 3, 5, 8, ...)
 - It is powerful to inherit estimating uncertainty [Theory]
 
 ### Planning Poker Game
 
-use in SCRUM Estimation, to let people talk their mind
+use in `SCRUM Estimation`, to:
+
+1. avoid one-sided view (swarm intelligence)
+2. let people talk their mind
 
 - Timing
   - 1 round ≈ 1 mim
@@ -72,8 +81,8 @@ tools can calculate it!
 - PERT Chart
 
   - Diagram of activities and dependencies
-  - PDM (Precedence Diagraming Method)
-  - Two types
+  - `PDM` (`P`recedence `D`iagraming `M`ethod)
+  - has two types
 
 - PERT vs Gantt Chart
 
@@ -123,4 +132,4 @@ tools can calculate it!
 
 ### Finalize Resource & Schedule
 
-- ex. AoN to team calendar
+- ex. AoN to team calendar: `not Gantt Chart`
