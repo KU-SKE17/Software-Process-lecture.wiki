@@ -107,8 +107,8 @@ Fault -> Latent Error -> effective Error -> Failure
 
 #### Dependability
 
-- `Fault Avoidance` - prevent by construction
-- `Fault Tolerance` - provide by redundancy
+- `Fault avoidance` - prevent by construction
+- `Fault tolerance` - provide by redundancy
 - `Error removal` - minimize by verification
 - `Error forecasting` - estimate by evaluation
 
@@ -126,7 +126,7 @@ Fault -> Latent Error -> effective Error -> Failure
 | :--------------------------------: | :-: | :--------------------: | :-: | :---------------------------------------: |
 |    Requirements Elicition or...    | <-> | create acceptance test | ->  |            Acceptance Testing             |
 |        System Design (Arch)        | ->  | create acceptance test | ->  |    System Testing Integration Testing     |
-| Software, Module, or Detail Design |     |                        |     |              Module testing               |
+| Software, Module, or Detail Design |     |                        |     |              Module Testing               |
 |      Implantation on (coding)      |     |    create Test Plan    |     |               Unit Testing                |
 
 - In Agile
@@ -198,10 +198,10 @@ Note: Concerns of tests
 - Have the test plan reviewed
 - Use a Template, or design one
 - Make it a "living" document
-- keep it up to date & relevant
-- part of the project "information radiator"
+- Keep it up to date & relevant
+- Part of the project "information radiator"
   [Scrum and XP from the Trenches]
-- test plan is online
+- Test plan is online
 
 ### 5. What are the Stages of Software Testing?
 
@@ -221,10 +221,11 @@ Note: Concerns of tests
 #### 3. `System Validation Test`
 
 - System tests (E2E testing)
-- Non-functional test. "-ilities"
-- usability, reliability, scalability (load testing services)
-- performance
-- security
+- Non-functional test "-ilities"
+- Usability, Reliability, 
+Scalability (load testing services)
+- Performance
+- Security
 
 #### 4. `Customer Acceptance Testing`
 
@@ -350,7 +351,7 @@ Risk
 
 - Error output
 - Screenshots
-- test case (code)
+- Test case (code)
 - "flash drive with data or files"
 - trace files, error logs, etc.
 
@@ -470,7 +471,7 @@ public class CoffeeMakerTest {
 
 ### Regular expressions (regex)
 
-- allow pattern matching for strings and can be combined into complex recognizers
+- Allow pattern matching for strings and can be combined into complex recognizers
 
 ## Week 7 - White-box, Black-box Testing
 
@@ -503,8 +504,8 @@ Goal
     - At least 1 test for each requirement
   - `Fault-based` test: common (bugs) dev mistakes
   - `Model-based` test: system model
-    - states machines -> visit every state
-    - use cases -> measure code coverage
+    - States machines -> visit every state
+    - Use cases -> measure code coverage
     - UML diagram -> check system behavior
   - `Structural` test
     - Statement Coverage
@@ -626,7 +627,7 @@ Partition principle
 
 Quasi Partitions
 
-- allow overlap partition
+- Allow overlap partition
 - Hope to find partition that dense in failures
 
 #### Combinatorial Test
