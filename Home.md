@@ -13,3 +13,4 @@ Software V&V lecture
 * [week3 Test Planning](https://github.com/SKE-survivors/Software-Process-lecture/wiki/Test-Planning)
 * [week4 Project State](https://github.com/SKE-survivors/Software-Process-lecture/wiki/Project-State)
 * [week5 Mock Objects & Mockito](https://github.com/SKE-survivors/Software-Process-lecture/wiki/Mock-Objects-&-Mockito)
+* [VV Midterm](https://github.com/ZEZAY/Software-Process-lecture/wiki/VV-Midterm)
