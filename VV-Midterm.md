@@ -66,8 +66,6 @@
 
 ## week1
 
----
-
 ### Verification
 
 - Is the product `right`?
@@ -92,8 +90,6 @@
 - allow dev. to unit test methods
 
 ## week2
-
----
 
 ### Mistake
 
@@ -159,8 +155,6 @@ Fault -> Latent Error -> effective Error -> Failure
 
 ## Week 3 - Test Plan, Test Report
 
----
-
 ### 1. What Information is Included in a Test Plan?
 
 - `Scope`
@@ -208,9 +202,9 @@ Note: Concerns of tests
 #### 1. `Unit Test`
 
 - Unit Test Plan, included RTM
-- create the test code - when is the test code written? (TDD?)
-- running unit tests (test plan: how to run tests?)
-- automate - use C.I. -> have results sent to your "informative radiator" - EveHolder used Github webhook to send notifications to Discord (information radiator)
+- Create the test code - when is the test code written? (TDD?)
+- Running unit tests (test plan: how to run tests?)
+- Automate - use C.I. -> have results sent to your "informative radiator" - EveHolder used Github webhook to send notifications to Discord (information radiator)
 
 #### 2. `Design Verification Test`
 
@@ -222,8 +216,8 @@ Note: Concerns of tests
 
 - System tests (E2E testing)
 - Non-functional test "-ilities"
-- Usability, Reliability, 
-Scalability (load testing services)
+- Usability, Reliability,
+  Scalability (load testing services)
 - Performance
 - Security
 
@@ -266,13 +260,13 @@ Risk
 
 #### 1. `Analyze` the defect
 
-- `verify it's really a defect`
-- `find the root cause` (test wrong? Was it the test or app executed wrong? product wrong?)
-- `determine` if it is `reproducible` or repeatable (logs are keys)
+- `Verify it's really a defect`
+- `Find the root cause` (test wrong? Was it the test or app executed wrong? product wrong?)
+- `Determine` if it is `reproducible` or repeatable (logs are keys)
 - how to reproduce
-- `find the minimum` steps to reproduce ((Investigate `alternative path`))
-- attempt to `isolate the issue`
-- `additional info` the could be useful to developers
+- `Find the minimum` steps to reproduce ((Investigate `alternative path`))
+- Attempt to `isolate the issue`
+- `Additional info` the could be useful to developers
 - (Determine if worth reporting)
 
 #### 2. `Report` it
@@ -295,8 +289,8 @@ Risk
 
 #### 5. `Close` the defect report
 
-- who closes a defect report? Depends on the project and organization.
-- tester can close
+- Who closes a defect report? Depends on the project and organization.
+- Tester can close
 - Defect Review Board decides
 
 ### 7. What are the risks associated with testing and test planning?
@@ -357,8 +351,6 @@ Risk
 
 ## Week 4 - Project State
 
----
-
 [here!](week4.md)
 
 | activities          | Unit Test | Design Verification | System Validation | Customer Acceptance |
@@ -373,8 +365,6 @@ Risk
 
 ## Week 5 - Test Doubles
 
----
-
 [VAV2021 mockobjects](https://github.com/VAV2021/mockobjects)
 
 Why
@@ -388,7 +378,7 @@ Provides test inputs:
 
 ### Notes
 
-- `Test Double` is the general term for stubs, mocks and fakes.
+- `Test Double` -> the general term for stubs, mocks and fakes.
 - `Stub` -> an object that provides predefined answers to method calls.
 - `Mock` -> an object on which you set expectations.
 - `Fake` -> an object with limited capabilities (for the purposes of testing), e.g. a fake web service.
@@ -396,7 +386,7 @@ Provides test inputs:
 
 ### Dummy Objects
 
-- an object that has no implementation which is used purely to populate arguments of method calls which are irrelevant to your test.
+- An object that has no implementation which is used purely to populate arguments of method calls which are irrelevant to your test.
 - (test that we `not care about the detail` of the objects)
 - Fill in dummy value into objects required as params for system under test but irrelevant to the test
 - Won't bother creating, especially if it's complicated
@@ -408,7 +398,7 @@ Provides test inputs:
 
 ### Fake Objects
 
-- lightweight implementation of heavyweight processes like database
+- Lightweight implementation of heavyweight processes like database
 - Use in-memory database (external database)
 
 ### Mock Objects
@@ -451,8 +441,6 @@ public class CoffeeMakerTest {
 
 ## Week 6 - Cucumber
 
----
-
 [gift note](https://docs.google.com/document/d/1_EFrkesY2cFIrI2x0FzbPpRM2I1qMtnZVdtWQC8Aj-A/edit)
 
 ### Use cases -> test cases
@@ -475,8 +463,6 @@ public class CoffeeMakerTest {
 
 ## Week 7 - White-box, Black-box Testing
 
----
-
 ### Terminology
 
 - `Test Case`: Set of inputs, execution conditions, pass/fail criteria
@@ -498,7 +484,7 @@ Goal
 ### Adequacy Criteria
 
 - `Adequacy Criteria`: A predicate of a program [true(satisfied criteria), false(not satisfied)]
-- set of test obligations
+- Set of test obligations
 
   - `Functional` test: spec
     - At least 1 test for each requirement
@@ -516,12 +502,12 @@ Result
 
 `satisfied`
 
-1. every test obligation satisfied (specification) by 1 or more tests
-2. all tests pass
+1. Every test obligation satisfied (specification) by 1 or more tests
+2. All tests pass
 
 `not satisfied`
 
-- provide info for improvement (let you know which req need more tests)
+- Provide info for improvement (let you know which req need more tests)
 - What to do? Unsatisfiability
   1. exclude (remove) unsatisfied obligation -> NO GOOD, hard to tell which executable
   2. conclude by measures coverage percentage (ex. 85% satisfy is okay)
@@ -537,8 +523,8 @@ Comparing Adequacy Criteria
 
 Situations to be useful (check criteria -> define more test or check req)
 
-- `Test selection` approaches -> derive test cases to cover statement
-- `Revealing missing tests` -> use statement coverage
+- `Test Selection` approaches -> derive test cases to cover statement
+- `Revealing Missing Tests` -> use statement coverage
 - `Automate Test Generation` approaches -> use automate test
 
 Goal
@@ -557,7 +543,7 @@ Goal
 Is testing adequate?
 
 - Use MC/DC metric (MC/DC: good when complex bool expression)
-- generate tests to achieve the metric
+- Generate tests to achieve the metric
 
 ```txt
 TOc = P * S * 2^T * O
