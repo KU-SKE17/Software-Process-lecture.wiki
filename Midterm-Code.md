@@ -171,7 +171,8 @@ task cucumber() {
         javaexec {
             main = "io.cucumber.core.cli.Main"
             classpath = configurations.cucumberRuntime + sourceSets.main.output + sourceSets.test.output
-            args = ['--plugin', 'pretty', '--glue', '<PACKAGE_NAME>', 'src/test/resources']
+            // edit args[3] to the project package (path after src/main/java)
+            args = ['--plugin', 'pretty', '--glue', '', 'src/test/resources']
             // other args = ['--snippets', 'camelcase']
         }
     }
