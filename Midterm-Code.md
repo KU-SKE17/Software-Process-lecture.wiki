@@ -213,6 +213,6 @@ CalculatorTest.java
 // add auto, after use @Given, @When, @Then, @Before
 import io.cucumber.java.en.*;
 
-// paste code from gradle terminal
-// edit the code
+// TODO: paste code from gradle terminal
+// TODO: edit the code
 ```
