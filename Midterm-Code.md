@@ -125,7 +125,7 @@ dependencies {
    }
    ```
 
-CalculatorTest.java
+Define method called [when, thenReturn]
 
 ```java
 // TODO: add (to use when, then)
@@ -137,14 +137,80 @@ when(calculator.add()).thenReturn(15);
 
 // check assert
 assertEquals(calculator.toString(), "x = 5, y = 10");
+```
 
-// check method called
+Check method called [verify]
+
+```java
 // verify(MockObject, TIME).METHOD;
 // TIME => times(int), atLeast(int), atMost(int), atLeastOnce(), never()
-verify(calculator).add(); // exactly once
-verify(calculator, times(2)).add(); // exactly 2 times
-verify(calculator, atLeast(2)).add(); // at least 2 times
+verify(calculator).add();               // exactly once
+verify(calculator, times(2)).add();     // exactly 2 times
+verify(calculator, atLeast(2)).add();   // at least 2 times
 ```
+
+Stub
+
+```java
+// Mockito#1 List
+List<String> mockList = (List<String>) mock(List.class);
+mockList.add("Apple"); // เรียกได้ แต่จะแก้ไม่ได้
+
+// ทำให้ต้องมาเขียนเอง
+when(mockList.get(anyInt())).thenReturn("Banana", "Apple");
+
+System.out.println(mockList.get(0));    // "Banana"
+System.out.println(mockList.get(1));    // "Apple"
+System.out.println(mockList.get(2));    // "Apple"
+```
+
+Spy
+
+```java
+// 1. ต้องมีของจริงก่อน
+List<String> realList = new ArrayList<String>();
+realList.add("Apple");
+realList.add("Banana");
+realList.add("Peter");
+
+// 2. Mockito.spy(obj) จะ monitorของจริงได้ แก้ตัวเองได้ แก้ของจริงไม่ได้
+List<String> spyList = Mockito.spy(realList);
+spyList.add("Gift");
+
+// when(spyList.get(anyInt())).thenReturn("Banana");
+
+System.out.println(spyList.get(0));     // "Apple"  -> "Banana"
+System.out.println(spyList.get(1));     // "Banana" -> "Banana"
+System.out.println(spyList.get(2));     // "Peter"  -> "Banana"
+System.out.println(spyList.get(3));     // "Gift"   -> "Banana"
+System.out.println(spyList.get(-1));    // error!   -> "Banana"
+System.out.println(spyList.get(5));     // error!   -> "Banana"
+
+System.out.println(realList.get(0));    // "Apple"
+System.out.println(realList.get(1));    // "Banana"
+System.out.println(realList.get(2));    // "Peter"
+System.out.println(realList.get(3));    // error!
+```
+
+ArgumentMatchers Static Methods
+
+| Method                          | matches                              |
+| :------------------------------ | :----------------------------------- |
+| any()                           | match anything, including null       |
+| any(Class<T>)                   | match any arg of type T, not null    |
+| anyBoolean()                    | boolean or non-null Boolean          |
+| anyDouble()                     | double or non-null Double            |
+| anyCollection()                 | any non-null Collection              |
+| anyCollectionOf(Class<T> clazz) | collection of type T                 |
+| anyList(Class<T> clazz)         | any non-null List                    |
+| argThat(matcher)                | custom ArgumentMatcher               |
+| intThat(matcher)                | custom matcher for int argument      |
+| doubleThat(matcher<Double>)     | custom ArgumentMatcher<Double>       |
+| eq(value)                       | argument equals value                |
+| contains(String substring)      | String argument containing substring |
+| endsWith(String suffix)         | String argument ending with suffix   |
+| matches(String regex)           | String matches a regular expression  |
+| startsWith(String prefix)       | String argument starting with prefix |
 
 ## Cucumber
 
