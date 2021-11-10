@@ -17,3 +17,4 @@ Software V&V lecture
 * [week5 Mock Objects & Mockito](https://github.com/SKE-survivors/Software-Process-lecture/wiki/Mock-Objects-&-Mockito)
 * [Midterm](https://github.com/ZEZAY/Software-Process-lecture/wiki/VV-Midterm)
 * [Midterm Code](https://github.com/ZEZAY/Software-Process-lecture/wiki/Midterm-Code)
+* [week14 Testing Generator](https://github.com/KU-SKE17/Software-Process-lecture/wiki/Auto-Testing-Tools)
