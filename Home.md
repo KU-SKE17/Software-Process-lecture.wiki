@@ -6,8 +6,9 @@ Software Process lecture
 * [week5 Estimation & Schedule](https://github.com/ZEZAY/Software-Process-lecture/wiki/Estimation-&-Schedule)
 * [week6 Cost Estimation & Budget Plan](https://github.com/ZEZAY/Software-Process-lecture/wiki/Cost-Estimation-&-Budget-Plan)
 
-Software V&V lecture [[VAV2021]](https://github.com/VAV2021/VAV2021)
+Software V&V lecture 
 
+* [Github [VAV2021]](https://github.com/VAV2021/VAV2021)
 * [Coursera Courses](https://www.coursera.org/specializations/software-testing-automation#courses)
 * [Coursera Quiz](https://github.com/SKE-survivors/Software-Process-lecture/wiki/Coursera-Quiz)
 * [week2 V-Model and Testing](https://github.com/SKE-survivors/Software-Process-lecture/wiki/V-Model-and-Testing)
