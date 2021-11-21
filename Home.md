@@ -5,6 +5,7 @@ Software Process lecture
 * [week4 Project Planning](https://github.com/SKE-survivors/Software-Process-lecture/wiki/Project-Planning)
 * [week5 Estimation & Schedule](https://github.com/ZEZAY/Software-Process-lecture/wiki/Estimation-&-Schedule)
 * [week6 Cost Estimation & Budget Plan](https://github.com/ZEZAY/Software-Process-lecture/wiki/Cost-Estimation-&-Budget-Plan)
+* [week9 Measurement and Analysis](https://github.com/KU-SKE17/Software-Process-lecture/wiki/Measurement-and-Analysis)
 
 Software V&V lecture 
 
