@@ -6,7 +6,7 @@ Software Process lecture
 * [week5 Estimation & Schedule](Estimation-&-Schedule)
 * [week6 Cost Estimation & Budget Plan](Cost-Estimation-&-Budget-Plan)
 * [week9 Measurement and Analysis](Measurement-and-Analysis)
-* [week10 Configuration Management](Configuration-Management-(CM-SCM))
+* [week10 Configuration Management](Configuration-Management)
 
 Software V&V lecture 
 
