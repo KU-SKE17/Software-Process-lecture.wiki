@@ -7,6 +7,7 @@ Software Process lecture
 * [week6 Cost Estimation & Budget Plan](Cost-Estimation-&-Budget-Plan)
 * [week9 Measurement and Analysis](Measurement-and-Analysis)
 * [week10 Configuration Management](Configuration-Management)
+* [week12 Software Process & Product Quality](Quality-Control)
 
 Software V&V lecture 
 
