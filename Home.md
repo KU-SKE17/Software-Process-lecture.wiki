@@ -6,6 +6,7 @@ Software Process lecture
 * [week5 Estimation & Schedule](https://github.com/ZEZAY/Software-Process-lecture/wiki/Estimation-&-Schedule)
 * [week6 Cost Estimation & Budget Plan](https://github.com/ZEZAY/Software-Process-lecture/wiki/Cost-Estimation-&-Budget-Plan)
 * [week9 Measurement and Analysis](https://github.com/KU-SKE17/Software-Process-lecture/wiki/Measurement-and-Analysis)
+* [week10](Configuration Management (CM SCM))
 
 Software V&V lecture 
 
