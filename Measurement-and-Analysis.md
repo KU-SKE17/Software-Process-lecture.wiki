@@ -149,7 +149,7 @@
 
 ### MA 1.1 Establish Measurement Objectives
 
--> Create KPI
+➢ Create KPI
 
 - Objectives in term of bushiness = KPI
 - `KPI`: Key Performance Indicator
@@ -161,7 +161,7 @@
 
 ### MA 1.2 Specify Measures
 
--> Choose 'What are the things that need to measure?'
+➢ Choose 'What are the things that need to measure?'
 
 - Example
   - Delivered Solution Quality
@@ -171,7 +171,7 @@
 
 ### MA 1.3 Specify Data Collection and Storage Procedure
 
--> Collection/Store data
+➢ Collection/Store data
 
 - What to be collected?
 - How to collect?
@@ -179,7 +179,7 @@
 
 ### MA 1.4 Specify Analysis Procedures
 
--> Manage [sort, classify, extract patters, ...] date before analysis
+➢ Manage [sort, classify, extract patters, ...] date before analysis
 
 ## MA 2 Provide Measurement Results
 
@@ -188,35 +188,35 @@
 
 ### MA 2.1 Obtain Measurement Data
 
--> Set Timeframe for data collection
+➢ Set Timeframe for data collection
 
--> Collection the data
+➢ Collection the data
 
 ### MA 2.2 Analyze Measurement Data
 
--> Analyze data (follow your MA 1.2)
+➢ Analyze data (follow your MA 1.2)
 
--> using analysis techniques
+➢ using analysis techniques
 
 ### MA 2.3 Store Data and Results
 
--> Store Data
+➢ Store Data
 
--> Data Cleaning
+➢ Data Cleaning
 
--> Data Transformations
+➢ Data Transformations
 
--> (real) Analysis
+➢ (real) Analysis
 
--> Reports/Dashboards
+➢ Reports/Dashboards
 
--> Store all of above items!
+➢ Store all of above items!
 
 - more [next week]
 
 ### MA 2.4 Communicate Results
 
--> Make Report
+➢ Make Report
 
 - Normal Report (Excel)
 - Dashboard (Tableau, Power BI)
