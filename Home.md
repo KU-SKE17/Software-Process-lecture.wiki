@@ -5,6 +5,7 @@ Software Process lecture
 * [week4 Project Planning](Project-Planning)
 * [week5 Estimation & Schedule](Estimation-&-Schedule)
 * [week6 Cost Estimation & Budget Plan](Cost-Estimation-&-Budget-Plan)
+* Midterm
 * [week9 Measurement and Analysis](Measurement-and-Analysis)
 * [week10 Configuration Management](Configuration-Management)
 * [week11 Project Monitoring & Control](Project-Monitoring-&-Control)
