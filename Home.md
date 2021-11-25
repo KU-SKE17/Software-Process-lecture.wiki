@@ -8,6 +8,7 @@ Software Process lecture
 * [week9 Measurement and Analysis](Measurement-and-Analysis)
 * [week10 Configuration Management](Configuration-Management)
 * [week12 Software Process & Product Quality](Quality-Control)
+* [week13 Product Integration](Product-Integration)
 
 Software V&V lecture 
 
