@@ -81,6 +81,8 @@ dependencies {
 }
 ```
 
+Dummy
+
 1. \*Use `Mockito.mock(class)`
 
    CalculatorTest.java
@@ -137,6 +139,22 @@ when(calculator.add()).thenReturn(15);
 
 // check assert
 assertEquals(calculator.toString(), "x = 5, y = 10");
+```
+
+Define method called [when, thenAnswer]
+
+```java
+ when(mock.someMethod(anyString())).thenAnswer(
+     new Answer() {
+         public Object answer(InvocationOnMock invocation) {
+             Object[] args = invocation.getArguments();
+             Object mock = invocation.getMock();
+             return "called with arguments: " + Arrays.toString(args);
+         }
+ });
+
+ //Following prints "called with arguments: [foo]"
+ System.out.println(mock.someMethod("foo"));
 ```
 
 Check method called [verify]
