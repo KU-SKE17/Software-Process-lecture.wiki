@@ -153,7 +153,7 @@ Define method called [when, thenAnswer]
          }
  });
 
- //Following prints "called with arguments: [foo]"
+ // following prints "called with arguments: [foo]"
  System.out.println(mock.someMethod("foo"));
 ```
 
