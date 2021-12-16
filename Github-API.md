@@ -1,5 +1,3 @@
-## Github REST API
-
 [APIs document](https://docs.github.com/en/rest)
 
 ### Testing setup
