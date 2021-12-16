@@ -1,6 +1,6 @@
 ## Github REST API
 
-[document guides](https://docs.github.com/en/rest/guides/getting-started-with-the-rest-api)
+[APIs document](https://docs.github.com/en/rest)
 
 ### Testing setup
 
